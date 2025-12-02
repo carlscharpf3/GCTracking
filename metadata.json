@@ -1,0 +1,5 @@
+{
+  "name": "GCSOTracking",
+  "description": "Arrest tracking system for Greene County Sheriff's Office with roster management and statistical dashboards.",
+  "requestFramePermissions": []
+}
